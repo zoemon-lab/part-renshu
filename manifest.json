@@ -1,0 +1,27 @@
+{
+  "name": "パートレンシュウ｜合唱のパート練習",
+  "short_name": "パートレンシュウ",
+  "description": "ソプラノ・アルト・テノール・バスなどのパートを、音の高さが見えるピアノロールで表示しながら再生。自分のパートを強調（他のパートを小さく）、ミュート・ソロ、テンポ40〜160%、小節を選んでくり返し、メトロノーム、カウントつき。「音取り」で各",
+  "id": "/part-renshu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be123c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
